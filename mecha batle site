@@ -1,0 +1,54 @@
+<html>
+    <title>Игра Mehca battle</title>
+    <body>
+        <header>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRclKccAxQ1ZlAmeBG_QchUqA23dcp1Cv5MD2FtcLQIA&s" width="50px" height="40px"/>
+            <a href="#weapon">оружия</a>
+            <a href="#mehanik">механики</a>
+            <a href="#yyy">режимы</a>
+        </header>
+        <main>
+            <h1 style="text-align:center;">Mehca battle</h1>
+            <h2 style ="text-align:center;">Игра с битвами роботов</h2>
+                <h3 id="weapon">какие оружия</h3>
+                    <p>В этой игре есть множество оружий.Есть сильные и есть слабые оружия.Все по своему хороши.</p>
+                        <table style="border:1px solid Purple">
+                                <tr>
+                                    <td style="border:1px solid Purple">оружия</td>
+                                    <td style="border:1px solid Purple">цена</td>
+                                    <td style="border:1px solid Purple">материалы</td>
+                                </tr>
+                                <tr>
+                                    <td style="border:1px solid Purple">молот</td>
+                                    <td style="border:1px solid Purple">1300</td>
+                                    <td style="border:1px solid Purple">нет</td>
+                                </tr>
+                                <tr>
+                                    <td style="border:1px solid Purple">Большая рука</td>
+                                    <td style="border:1px solid Purple">2500</td>
+                                    <td style="border:1px solid Purple">10ч50алм1колба</td>
+                                </tr>
+                        </table>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWV_XwCmq4Fumm8QUyLNiMIvg0I3LildqAtoblcB7k0w&s=10">
+                <h3 id="mehanik">механики</h3>
+                    <p>Большая часть механик заключается в разных руках.Можно красить роботов.Улучшать руки.и разные карты</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFbKJwMd-4Umf5ZzVYWA3zOPBCU8-WZf-H6DO4MhtTwg&s=10">
+                <h3 id="yyy">режимы</h3>
+                    <p>есть командный бой,все против всех,один на один и два на два.</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjBqO5YD1F8N4GhQuqkk8iD1UFb3vQyxV0qHagDtr-EA&s=10">
+        </main>
+        <footer>
+            <a href="#uapka">в начало</a>
+            <p>номер 676 676 67 67</p>
+            <p>адрес:yvol strit 15b</p>
+        <form>
+
+            <p><label>введите имя<input type="text"></label></p>
+            <p><label>введите телефон<input type="tel"></label></p>
+            <p><label><input type="checkbox">подключить рассылку</label></p>
+            <input type="submit" value="отправить">
+
+        </form>
+        </footer>
+    </body>
+</html>
